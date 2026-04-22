@@ -1,0 +1,4 @@
+Metric,Random Forest,Decision Tree
+Inner best_score_ (mean across outer folds),0.4936494681004307,0.4689027100693949
+Outer nested CV score (mean across outer folds),0.48007582311820557,0.4696610179869773
+Gap (inner - outer),0.01357364498222513,-0.0007583079175824126
